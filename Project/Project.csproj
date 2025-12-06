@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FF0A4A20-6451-4599-9B2F-035F725247CA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Project</RootNamespace>
+    <AssemblyName>Project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Model\ModelStation.cs" />
+    <Compile Include="Model\ModelDevice.cs" />
+    <Compile Include="Model\Common\ModelSysCutTime.cs" />
+    <Compile Include="Model\ControlFactory\Model\ConfigAttribute.cs" />
+    <Compile Include="Model\ControlFactory\Model\FactoryConfig.cs" />
+    <Compile Include="Model\ControlFactory\Model\FactoryControlCreate.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ControlFactory\Interface\IControlFactory.cs" />
+    <Compile Include="Model\ControlFactory\Model\ModelConfig.cs" />
+    <Compile Include="Model\ControlFactory\Model\ProductBase.cs" />
+    <Compile Include="Model\ControlFactory\Model\ProductTextbox.cs" />
+    <Compile Include="Model\ControlFactory\Model\ProductCheckBox.cs" />
+    <Compile Include="Model\ControlFactory\Model\ProductCombobox.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="BLL\Log\SysLogConfig.cs" />
+    <Compile Include="Model\Common\Result.cs" />
+    <Compile Include="View\ViewConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\ViewConfig.Designer.cs">
+      <DependentUpon>ViewConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\ViewInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\ViewInfo.Designer.cs">
+      <DependentUpon>ViewInfo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="View\ViewConfig.resx">
+      <DependentUpon>ViewConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\ViewInfo.resx">
+      <DependentUpon>ViewInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CommonMethod\CommonMethod.csproj">
+      <Project>{d5d116b7-2193-40eb-980b-9277b41159ef}</Project>
+      <Name>CommonMethod</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogCtrl\LogCtrl.csproj">
+      <Project>{430198b5-ccdd-4246-b847-becbb8b975b0}</Project>
+      <Name>LogCtrl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PurviewManagement\PurviewManagement.csproj">
+      <Project>{dfe933d3-e705-4073-b7c8-cf2a96005321}</Project>
+      <Name>PurviewManagement</Name>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </ProjectReference>
+    <ProjectReference Include="..\TcpipConnect\TcpipConnect.csproj">
+      <Project>{0eb4b864-03c2-48e1-ad48-bbc6339f2049}</Project>
+      <Name>TcpipConnect</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TipsFrm\TipsFrm.csproj">
+      <Project>{88b20481-e9ac-4a04-bb94-f69b88a44d40}</Project>
+      <Name>TipsFrm</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controls\" />
+    <Folder Include="DAL\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

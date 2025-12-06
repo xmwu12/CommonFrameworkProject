@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0EB4B864-03C2-48E1-AD48-BBC6339F2049}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TcpipConnect</RootNamespace>
+    <AssemblyName>TcpipConnect</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DAL\DataGridViewConfig\DgvShow\ClientsShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvBase\ClientsDgvBase.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvColStyle\BaseStyleFunc.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvColStyle\ClientsColsStyle.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DataTable\ClientsDatatable.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\DgvCreate.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Interface\Tcp\ICommunicatTcpipServer.cs" />
+    <Compile Include="Interface\Tcp\ICommunicatTcpipCilent.cs" />
+    <Compile Include="Interface\Tcp\ICommunicateBase.cs" />
+    <Compile Include="Interface\DataGridView\IDgvShow.cs" />
+    <Compile Include="Interface\DataGridView\IDgvBase.cs" />
+    <Compile Include="Interface\DataGridView\IColStyle.cs" />
+    <Compile Include="Interface\DataGridView\IDatatable.cs" />
+    <Compile Include="Interface\INewItem.cs" />
+    <Compile Include="Interface\IModifyItem.cs" />
+    <Compile Include="Interface\IDeleteItem.cs" />
+    <Compile Include="Interface\Tcp\IUserGetConfig.cs" />
+    <Compile Include="Interface\Tcp\IUserSetConfig.cs" />
+    <Compile Include="Model\ModelErr.cs" />
+    <Compile Include="Model\ModelConfig.cs" />
+    <Compile Include="Model\ModelTcpClientData.cs" />
+    <Compile Include="Model\ModelTcpClientStatue.cs" />
+    <Compile Include="Model\ModelTcpConnectClient.cs" />
+    <Compile Include="Model\ModelTcpConnectServer.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="DAL\ServerDeleteItem.cs" />
+    <Compile Include="DAL\ServersModidyItem.cs" />
+    <Compile Include="DAL\ServersNewItem.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DataTable\ServersDatatable.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvColStyle\ServersColsStyle.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvBase\ServersDgvBase.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvShow\ServersShow.cs" />
+    <Compile Include="DAL\Tcp\TcpipGetConfig.cs" />
+    <Compile Include="DAL\Tcp\TcpipSetConfig.cs" />
+    <Compile Include="DAL\Tcp\TcpIpSocketClient.cs" />
+    <Compile Include="DAL\Tcp\TcpIpSocketClients.cs" />
+    <Compile Include="DAL\Tcp\TcpIpSocketServer.cs" />
+    <Compile Include="Controls\TcpipControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\TcpipControl.Designer.cs">
+      <DependentUpon>TcpipControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\TcpIpClientGridCreate.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\TcpIpServerGridCreate.cs" />
+    <Compile Include="View\ViewSeversEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\ViewSeversEdit.Designer.cs">
+      <DependentUpon>ViewSeversEdit.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Controls\TcpipControl.resx">
+      <DependentUpon>TcpipControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\ViewSeversEdit.resx">
+      <DependentUpon>ViewSeversEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="BLL\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CommonMethod\CommonMethod.csproj">
+      <Project>{d5d116b7-2193-40eb-980b-9277b41159ef}</Project>
+      <Name>CommonMethod</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Config\Config.csproj">
+      <Project>{4b8edd6e-37cf-4e8f-847d-102e7c19a01e}</Project>
+      <Name>Config</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-清空.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\帮助.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\创建.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\断开连接%281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\连接1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\删除.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\刷新%281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\文件夹.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\修改%285%29.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

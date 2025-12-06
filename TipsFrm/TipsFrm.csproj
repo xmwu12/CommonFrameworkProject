@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{88B20481-E9AC-4A04-BB94-F69B88A44D40}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TipsFrm</RootNamespace>
+    <AssemblyName>TipsFrm</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLL\UserConfigFunc.cs" />
+    <Compile Include="BLL\UserCreateConfigPageFunc.cs" />
+    <Compile Include="BLL\UserRefreshInfo.cs" />
+    <Compile Include="BLL\UserTriggerInfo.cs" />
+    <Compile Include="Control\ConfigCotrol.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Control\ConfigCotrol.Designer.cs">
+      <DependentUpon>ConfigCotrol.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DAL\InfoShow\AlarmInfoShow.cs" />
+    <Compile Include="DAL\InfoShow\CurTriggerShow.cs" />
+    <Compile Include="DAL\CreateInfo\CreateTriggerByHistory.cs" />
+    <Compile Include="DAL\CreateInfo\CreateTrigger.cs" />
+    <Compile Include="DAL\CreateInfo\CreateAlarmInfo.cs" />
+    <Compile Include="DAL\CreateInfo\CreateBase.cs" />
+    <Compile Include="DAL\CreateInfo\CreateInfo.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvIColStyle\AlarmInfoColStyle.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvIColStyle\BaseStyleFunc.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvBase\AlarmInfoDgvBase.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvShow\AlarmInfoDgvShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DataTable\AlarmInfoDatatable.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\AlarmInfoDgvCreate.cs" />
+    <Compile Include="DAL\InfoRead\AlarmInfoRead.cs" />
+    <Compile Include="DAL\InfoSave\AlarmInfoSave.cs" />
+    <Compile Include="DAL\FileTypeConfig\CsvReadAndSaveBase.cs" />
+    <Compile Include="DAL\Interface\IConfigSave.cs" />
+    <Compile Include="DAL\Interface\IConfigRead.cs" />
+    <Compile Include="DAL\InfoSave\HistoryTriggerSave.cs" />
+    <Compile Include="DAL\Interface\ISearch.cs" />
+    <Compile Include="DAL\Interface\IShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\DgvCreate.cs" />
+    <Compile Include="DAL\Interface\IDatatable.cs" />
+    <Compile Include="DAL\Interface\IDgvBase.cs" />
+    <Compile Include="DAL\Interface\IDgvShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DataTable\HistoryTriggerDatatable.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvShow\HistoryTriggerDgvShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvBase\HistoryTriggerDgvBase.cs" />
+    <Compile Include="DAL\Interface\IColStyle.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvIColStyle\HistoryTriggerColStyle.cs" />
+    <Compile Include="DAL\Interface\IUserConfigFunc.cs" />
+    <Compile Include="DAL\Interface\IUserCreateConfigPageFunc.cs" />
+    <Compile Include="DAL\Interface\IUserRefreshInfo.cs" />
+    <Compile Include="DAL\InfoShow\HistoryTriggerShow.cs" />
+    <Compile Include="DAL\Interface\IUserTriggerInfo.cs" />
+    <Compile Include="Model\ModelTriggerInfo.cs" />
+    <Compile Include="Model\AlarmInfo.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\EmInfoType.cs" />
+    <Compile Include="Model\EmLevel.cs" />
+    <Compile Include="Model\ModelInfo.cs" />
+    <Compile Include="Model\ModelResult.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="DAL\FileTypeConfig\SaveConfig.cs" />
+    <Compile Include="DAL\FileTypeConfig\ReadConfig.cs" />
+    <Compile Include="DAL\InfoSave\SysInfoSave.cs" />
+    <Compile Include="DAL\InfoRead\SysInfoRead.cs" />
+    <Compile Include="DAL\InfoShow\SysInfoShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\SysInfoDgvCreate.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvCreate\TriggerDgvCreate.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DataTable\SysInfoDatatable.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DataTable\TriggerDatatable.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvShow\SysInfoDgvShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvShow\TriggerDgvShow.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvBase\SysInfoDgvBase.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvBase\TriggerDgvBase.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvIColStyle\SysInfoColStyle.cs" />
+    <Compile Include="DAL\DataGridViewConfig\DgvIColStyle\TriggerColStyle.cs" />
+    <Compile Include="Form\ViewTrigger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\ViewTrigger.Designer.cs">
+      <DependentUpon>ViewTrigger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\ViewToConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\ViewToConfig.Designer.cs">
+      <DependentUpon>ViewToConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\ViewTipsTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\ViewTipsTest.Designer.cs">
+      <DependentUpon>ViewTipsTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\ViewHistroryTrigger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\ViewHistroryTrigger.Designer.cs">
+      <DependentUpon>ViewHistroryTrigger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\ViewNomalTrigger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\ViewNomalTrigger.Designer.cs">
+      <DependentUpon>ViewNomalTrigger.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Control\ConfigCotrol.resx">
+      <DependentUpon>ConfigCotrol.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Form\ViewTrigger.resx">
+      <DependentUpon>ViewTrigger.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\ViewToConfig.resx">
+      <DependentUpon>ViewToConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\ViewTipsTest.resx">
+      <DependentUpon>ViewTipsTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\ViewHistroryTrigger.resx">
+      <DependentUpon>ViewHistroryTrigger.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\ViewNomalTrigger.resx">
+      <DependentUpon>ViewNomalTrigger.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CommonMethod\CommonMethod.csproj">
+      <Project>{d5d116b7-2193-40eb-980b-9277b41159ef}</Project>
+      <Name>CommonMethod</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Config\Config.csproj">
+      <Project>{4b8edd6e-37cf-4e8f-847d-102e7c19a01e}</Project>
+      <Name>Config</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HZH_Controls\HZH_Controls.csproj">
+      <Project>{af32e163-c577-4cbc-a072-0dc1ce0e1da3}</Project>
+      <Name>HZH_Controls</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
