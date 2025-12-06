@@ -40,7 +40,7 @@ namespace PathMangerment
         /// <summary>
         /// 数据库密码
         /// </summary>
-        public string PassWord { get; set; }
+        public string Password { get; set; }
 
         /// <summary>
         /// 数据库表名

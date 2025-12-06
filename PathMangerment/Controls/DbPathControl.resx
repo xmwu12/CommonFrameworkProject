@@ -117,4 +117,26 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="ConfigBtn.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAARVJREFUOE+t
+        k71OwzAUhc3AwMyfiqq+EVKnDmy8BgtLHeVPMWKolL1PUYmRJ4CZmQEEggHRoel3zbWURE4XeqSjXF9/
+        50qJHbN3JUlynOe5zbJshV+p3/EDzoqiOFMsLoBLQm/AzYA/2J8q3hXhq0ggaoZca+xP1tpzmj8xOGbY
+        3zRNJxo3hqbtQ30TesRj6htdO437AU8BjFnCVVUdKXuv/RcfFgF8BbjvXnjR2tv4sAjoW5p8yFvqC7yS
+        dTtM7VphP6BpmoMw4FkDS1nXdX3I2u4IizuvMA8bAmvbayDc5ZxzIxrtYyylz3PodNbwYx8O+tdFCmJj
+        indeZS7QTPG4yrI8AbwTOAQZ+slzwY92qti+ZMwWSgKN1rM5tZwAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="CancelBtn.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAVBJREFUOE+t
+        UrtKA1EQ3VIwWhgIKFgo+CU2sfAPAhZiZ2tn5Dbu090NC/svVtapUiooKgjGZ5Mygo9zbmZk97JikwOH
+        OzPnzNzZy3pzR1EUy1EUGfAcfAefJe6DS2JrRhiGO2yI4/i7idAecXbFXgfEfbfhLyZJ0pO2GdI0XceA
+        KUXZYIDzXhsQ3+IscHID5tM8z1el3d6eVsyGNdzSQf4AXmdZtiK+vvrAU9YskFypANOYG7EeBMGm3gRt
+        C9rv+yAesW6BwocKwjtuIDK32eDgqgf5q8h2wMQRR77vt0XWN3IHjEW2A4YVcYgbF1l3PwF8UR8GXLBu
+        geRIBfBEamuIa4+I+Fg8HHDImkVZli0U30R8gsg/8aZivmQNMQfa9Y0xC9I+A9be1Yb/iAHb0lYHfuUD
+        GL7cBiUaP8E9sTcDRj7WGaifRDKO+Khimxc87wfZwXp9rwTsPgAAAABJRU5ErkJggg==
+</value>
+  </data>
 </root>

@@ -53,11 +53,17 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="BLL\EncryAndDecryHelper.cs" />
-    <Compile Include="DbPathRowControl.cs">
+    <Compile Include="Controls\DbPathRowControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="DbPathRowControl.Designer.cs">
+    <Compile Include="Controls\DbPathRowControl.Designer.cs">
       <DependentUpon>DbPathRowControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DbPathControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\DbPathControl.Designer.cs">
+      <DependentUpon>DbPathControl.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -91,8 +97,11 @@
     <Compile Include="View\ViewInfo.Designer.cs">
       <DependentUpon>ViewInfo.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="DbPathRowControl.resx">
+    <EmbeddedResource Include="Controls\DbPathRowControl.resx">
       <DependentUpon>DbPathRowControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DbPathControl.resx">
+      <DependentUpon>DbPathControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
